@@ -1,5 +1,5 @@
 const fuente = "confiable"
-let informacionVerificada = true
+let informacionVerificada = true&& fuente === "confiable"
 
 console.log("Algoritmo de verificación de información")
 console.log("Fuente revisada:", fuente)
