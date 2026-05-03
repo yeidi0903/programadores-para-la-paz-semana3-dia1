@@ -1,47 +1,46 @@
 Conceptos básicos de while – Semana 3 Día 3
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Yeidi Paola castro
+Fecha:02/05/2026
+Nombre de la rama:yeidi-castro
 
 Responde con tus propias palabras.
 
 1. ¿Qué significa repetir instrucciones en programación?
 
-Respuesta:
-
+Respuesta:Significa ejecutar varias veces una misma acción o conjunto de instrucciones sin tener que escribirlas nuevamente, usando estructuras como ciclos.
 2. ¿Qué es un ciclo while?
 
-Respuesta:
+Respuesta:Es una estructura de programación que repite un bloque de código mientras una condición sea verdadera.
 
 3. ¿Qué significa la condición dentro de un while?
 
-Respuesta:
+Respuesta:Es la regla que se evalúa para decidir si el ciclo continúa o se detiene. Si es verdadera, el ciclo sigue; si es falsa, se detiene.
 
 4. ¿Por qué es importante cambiar una variable dentro del while?
 
-Respuesta:
+Respuesta:Porque permite que la condición deje de ser verdadera en algún momento, evitando que el ciclo se repita infinitamente.
 
 5. ¿Qué es un ciclo infinito?
 
-Respuesta:
+Respuesta:Es un ciclo que nunca se detiene porque la condición siempre se cumple y no hay forma de salir de él.
 
 6. ¿Qué hace el comando npm run practicar?
 
-Respuesta:
+Respuesta:Ejecuta un script llamado “practicar” que está definido en el archivo package.json de un proyecto Node.js.
 
 7. ¿Dónde está definido el comando practicar?
 
-Respuesta:
+Respuesta:Está definido dentro del archivo package.json
 
 8. ¿Qué diferencia hay entre node archivo.js y npm run practicar?
 
-Respuesta:
+Respuesta:node archivo.js ejecuta directamente un archivo de JavaScript, mientras que npm run practicar ejecuta un comando configurado previamente en el package.json.
 
 9. ¿Cómo puede servir un while para revisar varias fuentes de información?
 
-Respuesta:
+Respuesta:Puede usarse para recorrer una lista de datos o fuentes, revisando una por una hasta terminar todas.
 
 10. ¿Cómo puede relacionarse un ciclo con el seguimiento de propuestas comunitarias?
 
-Respuesta:
+Respuesta:Puede ayudar a revisar constantemente el estado de cada propuesta, actualizarlas y verificarlas hasta que todas sean evaluadas o completadas.
