@@ -1,5 +1,5 @@
 let fuenteActual = 1
-const totalFuentes = 8
+const totalFuentes = 7
 
 console.log("Revisión de fuentes antes de compartir información")
 

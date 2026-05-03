@@ -1,5 +1,5 @@
 let propuestaActual = 1
-const totalPropuestas = 10
+const totalPropuestas = 12
 
 console.log("Conteo de propuestas comunitarias")
 

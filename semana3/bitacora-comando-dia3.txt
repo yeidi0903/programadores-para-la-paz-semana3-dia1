@@ -1,7 +1,7 @@
 Bitácora de comando – Semana 3 Día 3
 
 Nombre del estudiante: yeidi Paola Castro
-Fecha:02/05/2026
+Fecha:04/05/2026
 Nombre de la rama:yeidi-castro
 
 Comando nuevo del día:
@@ -55,4 +55,4 @@ Respuesta:git commit -m "Ciclos while en JavaScript semana 3 dia 3"
 
 12. Comando usado para publicar la rama:
 
-Respuesta:git push -u origin nombres_apellidos
+Respuesta: git push -u origin nombres_apellidos
