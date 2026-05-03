@@ -24,18 +24,7 @@ author = "agent"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
- HEAD
 args = "node algoritmo-verificacion.js && node decision-comunitaria.js"
 
 [workflows.workflow.metadata]
 outputType = "console"
-
-args = "npm run practicar"
-
-[workflows.workflow.metadata]
-outputType = "console"
-
-[deployment]
-deploymentTarget = "vm"
-run = ["node", "ciclo-while.js"]
-edc2095 (Saved progress at the end of the loop)
